@@ -1,0 +1,92 @@
+@page
+@model HotelReservationsManager.Pages_Reservations.CreateModel
+
+@{
+    ViewData["Title"] = "Create Reservation";
+}
+
+<h1>Create Reservation</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+
+            {{!-- Show ALL validation errors including model-level --}}
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                    {
+                        <div>@error.ErrorMessage</div>
+                    }
+                </div>
+            }
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Room</label>
+                <select name="Reservation.RoomId" class="form-select">
+                    <option value="">-- Select a room --</option>
+                    @foreach (var item in Model.RoomOptions)
+                    {
+                        <option value="@item.Value">@item.Text</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Created By (Employee)</label>
+                <select name="Reservation.UserId" class="form-select">
+                    <option value="">-- Select employee --</option>
+                    @foreach (var item in Model.UserOptions)
+                    {
+                        <option value="@item.Value">@item.Text</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Check-In Date</label>
+                <input name="Reservation.CheckInDate" class="form-control" type="date" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Check-Out Date</label>
+                <input name="Reservation.CheckOutDate" class="form-control" type="date" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Clients</label>
+                <div class="border rounded p-2" style="max-height: 200px; overflow-y: auto;">
+                    @foreach (var client in Model.ClientOptions)
+                    {
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   name="SelectedClientIds"
+                                   value="@client.Value"
+                            @(client.Selected ? "checked" : null) />
+                            <label class="form-check-label">@client.Text</label>
+                        </div>
+                    }
+                </div>
+                <small class="text-muted">Select at least one client.</small>
+            </div>
+
+            <div class="mb-2 form-check">
+                <input class="form-check-input" type="checkbox" name="Reservation.BreakfastIncluded" value="true" />
+                <label class="form-check-label">Breakfast Included (+15 per person/night)</label>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input class="form-check-input" type="checkbox" name="Reservation.AllInclusive" value="true" />
+                <label class="form-check-label">All Inclusive (+40 per person/night)</label>
+            </div>
+
+            <div class="mt-3">
+                <input type="submit" value="Create Reservation" class="btn btn-primary" />
+                <a asp-page="Index" class="btn btn-secondary ms-2">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>

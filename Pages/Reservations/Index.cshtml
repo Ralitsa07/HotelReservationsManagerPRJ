@@ -1,0 +1,88 @@
+﻿@page
+@model HotelReservationsManager.Pages_Reservations.IndexModel
+
+@{
+    ViewData["Title"] = "Reservations";
+}
+
+<h1>Reservations</h1>
+
+@if (User.Identity != null && User.Identity.IsAuthenticated)
+{
+    <p>
+        <a asp-page="Create" class="btn btn-success btn-sm">+ Create New</a>
+    </p>
+}
+
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Room #</th>
+            <th>Check-In</th>
+            <th>Check-Out</th>
+            <th>Breakfast</th>
+            <th>All Inclusive</th>
+            <th>Total</th>
+            <th>Created By</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Reservation)
+        {
+            <tr>
+                <td>@item.Room?.Number</td>
+                <td>@item.CheckInDate</td>
+                <td>@item.CheckOutDate</td>
+                <td>@(item.BreakfastIncluded ? "✔" : "—")</td>
+                <td>@(item.AllInclusive ? "✔" : "—")</td>
+                <td>@item.TotalAmount?.ToString("F2") лв.</td>
+                <td>@item.User?.Username</td>
+                <td>
+                    <a asp-page="./Details" asp-route-id="@item.Id">Details</a>
+
+                    @if (User.Identity != null && User.Identity.IsAuthenticated)
+                    {
+                        <text> | </text>
+                        <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a>
+                    }
+
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <text> | </text>
+                        <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.TotalPages > 1)
+{
+    <nav>
+        <ul class="pagination">
+            <li class="page-item @(Model.CurrentPage == 1 ? "disabled" : "")">
+                <a class="page-link"
+                   asp-page="Index"
+                   asp-route-currentPage="@(Model.CurrentPage - 1)"
+                   asp-route-pageSize="@Model.PageSize">Previous</a>
+            </li>
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                    <a class="page-link"
+                       asp-page="Index"
+                       asp-route-currentPage="@i"
+                       asp-route-pageSize="@Model.PageSize">@i</a>
+                </li>
+            }
+            <li class="page-item @(Model.CurrentPage == Model.TotalPages ? "disabled" : "")">
+                <a class="page-link"
+                   asp-page="Index"
+                   asp-route-currentPage="@(Model.CurrentPage + 1)"
+                   asp-route-pageSize="@Model.PageSize">Next</a>
+            </li>
+        </ul>
+    </nav>
+}

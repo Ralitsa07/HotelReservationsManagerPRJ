@@ -1,0 +1,131 @@
+﻿@page
+@model HotelReservationsManager.Pages_Rooms.IndexModel
+
+@{
+    ViewData["Title"] = "Rooms";
+}
+
+<h1>Rooms</h1>
+
+@if (User.IsInRole("Admin"))
+{
+    <p>
+        <a asp-page="Create" class="btn btn-primary btn-sm">Create New</a>
+    </p>
+}
+
+<form method="get" class="row g-2 mb-3 align-items-end">
+    <div class="col-auto">
+        <label class="form-label small">Min. capacity</label>
+        <input type="number" name="FilterCapacity" value="@Model.FilterCapacity"
+               class="form-control" min="1" placeholder="Any" style="width:100px" />
+    </div>
+    <div class="col-auto">
+        <label class="form-label small">Type</label>
+        <select name="FilterType" class="form-select">
+            <option value="">All types</option>
+            @foreach (var type in Model.RoomTypes)
+            {
+                <option value="@type" selected="@(Model.FilterType == type)">@type</option>
+            }
+        </select>
+    </div>
+    <div class="col-auto">
+        <label class="form-label small">Availability</label>
+        <select name="FilterAvailability" class="form-select">
+            <option value="">All</option>
+            <option value="free" selected="@(Model.FilterAvailability == "free")">Free</option>
+            <option value="occupied" selected="@(Model.FilterAvailability == "occupied")">Occupied</option>
+        </select>
+    </div>
+    <div class="col-auto">
+        <label class="form-label small">Per page</label>
+        <select name="PageSize" class="form-select" onchange="this.form.submit()">
+            @foreach (var size in new[] { 10, 25, 50 })
+            {
+                <option value="@size" selected="@(Model.PageSize == size)">@size</option>
+            }
+        </select>
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-secondary">Filter</button>
+    </div>
+    <div class="col-auto">
+        <a asp-page="Index" class="btn btn-outline-secondary">Clear</a>
+    </div>
+    <input type="hidden" name="CurrentPage" value="1" />
+</form>
+
+<p class="text-muted small">Showing @Model.Room.Count of @Model.TotalCount rooms</p>
+
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Number</th>
+            <th>@Html.DisplayNameFor(model => model.Room[0].Type)</th>
+            <th>@Html.DisplayNameFor(model => model.Room[0].Capacity)</th>
+            <th>@Html.DisplayNameFor(model => model.Room[0].IsFree)</th>
+            <th>Adult price / night</th>
+            <th>Child price / night</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Room)
+        {
+            <tr class="@(item.IsFree ? "" : "table-warning")">
+                <td>@Html.DisplayFor(modelItem => item.Number)</td>
+                <td>@Html.DisplayFor(modelItem => item.Type)</td>
+                <td>@Html.DisplayFor(modelItem => item.Capacity)</td>
+                <td>@(item.IsFree ? "✔ Free" : "✘ Occupied")</td>
+                <td>@item.PriceAdult.ToString("C")</td>
+                <td>@item.PriceKid.ToString("C")</td>
+                <td>
+                    <a asp-page="./Details" asp-route-id="@item.Id">Details</a>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <text> | </text>
+                        <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a>
+                        <text> | </text>
+                        <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.TotalPages > 1)
+{
+    <nav>
+        <ul class="pagination">
+            <li class="page-item @(Model.CurrentPage == 1 ? "disabled" : "")">
+                <a class="page-link" asp-page="Index"
+                   asp-route-FilterCapacity="@Model.FilterCapacity"
+                   asp-route-FilterType="@Model.FilterType"
+                   asp-route-FilterAvailability="@Model.FilterAvailability"
+                   asp-route-PageSize="@Model.PageSize"
+                   asp-route-CurrentPage="@(Model.CurrentPage - 1)">Previous</a>
+            </li>
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                    <a class="page-link" asp-page="Index"
+                       asp-route-FilterCapacity="@Model.FilterCapacity"
+                       asp-route-FilterType="@Model.FilterType"
+                       asp-route-FilterAvailability="@Model.FilterAvailability"
+                       asp-route-PageSize="@Model.PageSize"
+                       asp-route-CurrentPage="@i">@i</a>
+                </li>
+            }
+            <li class="page-item @(Model.CurrentPage == Model.TotalPages ? "disabled" : "")">
+                <a class="page-link" asp-page="Index"
+                   asp-route-FilterCapacity="@Model.FilterCapacity"
+                   asp-route-FilterType="@Model.FilterType"
+                   asp-route-FilterAvailability="@Model.FilterAvailability"
+                   asp-route-PageSize="@Model.PageSize"
+                   asp-route-CurrentPage="@(Model.CurrentPage + 1)">Next</a>
+            </li>
+        </ul>
+    </nav>
+}

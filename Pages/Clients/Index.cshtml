@@ -1,0 +1,106 @@
+@page
+@model HotelReservationsManager.Pages_Clients.IndexModel
+
+@{
+    ViewData["Title"] = "Clients";
+}
+
+<h1>Clients</h1>
+
+@if (User.Identity != null && User.Identity.IsAuthenticated)
+{
+    <p>
+        <a asp-page="Create" class="btn btn-primary btn-sm">Create New</a>
+    </p>
+}
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <input type="text" name="SearchTerm" value="@Model.SearchTerm"
+               class="form-control" placeholder="Search by first or last name" />
+    </div>
+    <div class="col-auto">
+        <select name="PageSize" class="form-select" onchange="this.form.submit()">
+            @foreach (var size in new[] { 10, 25, 50 })
+            {
+                <option value="@size" selected="@(Model.PageSize == size)">@size per page</option>
+            }
+        </select>
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-secondary">Search</button>
+    </div>
+    @if (!string.IsNullOrWhiteSpace(Model.SearchTerm))
+    {
+        <div class="col-auto">
+            <a asp-page="Index" class="btn btn-outline-secondary">Clear</a>
+        </div>
+    }
+    <input type="hidden" name="CurrentPage" value="1" />
+</form>
+
+<p class="text-muted small">Showing @Model.Client.Count of @Model.TotalCount clients</p>
+
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.Client[0].FirstName)</th>
+            <th>@Html.DisplayNameFor(model => model.Client[0].LastName)</th>
+            <th>@Html.DisplayNameFor(model => model.Client[0].MobileNumber)</th>
+            <th>@Html.DisplayNameFor(model => model.Client[0].Email)</th>
+            <th>@Html.DisplayNameFor(model => model.Client[0].IsAdult)</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Client)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.FirstName)</td>
+                <td>@Html.DisplayFor(modelItem => item.LastName)</td>
+                <td>@Html.DisplayFor(modelItem => item.MobileNumber)</td>
+                <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                <td>@(item.IsAdult ? "Adult" : "Child")</td>
+                <td>
+                    <a asp-page="./Details" asp-route-id="@item.Id">Details</a>
+                    <text> | </text>
+                    <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <text> | </text>
+                        <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (Model.TotalPages > 1)
+{
+    <nav>
+        <ul class="pagination">
+            <li class="page-item @(Model.CurrentPage == 1 ? "disabled" : "")">
+                <a class="page-link" asp-page="Index"
+                   asp-route-SearchTerm="@Model.SearchTerm"
+                   asp-route-PageSize="@Model.PageSize"
+                   asp-route-CurrentPage="@(Model.CurrentPage - 1)">Previous</a>
+            </li>
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                    <a class="page-link" asp-page="Index"
+                       asp-route-SearchTerm="@Model.SearchTerm"
+                       asp-route-PageSize="@Model.PageSize"
+                       asp-route-CurrentPage="@i">@i</a>
+                </li>
+            }
+            <li class="page-item @(Model.CurrentPage == Model.TotalPages ? "disabled" : "")">
+                <a class="page-link" asp-page="Index"
+                   asp-route-SearchTerm="@Model.SearchTerm"
+                   asp-route-PageSize="@Model.PageSize"
+                   asp-route-CurrentPage="@(Model.CurrentPage + 1)">Next</a>
+            </li>
+        </ul>
+    </nav>
+}

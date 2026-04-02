@@ -1,0 +1,143 @@
+@page
+@model HotelReservationsManager.Pages_Reservations.EditModel
+
+@{
+    ViewData["Title"] = "Edit Reservation";
+}
+
+<h1>Edit Reservation</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                    {
+                        <div>@error.ErrorMessage</div>
+                    }
+                </div>
+            }
+
+            <input type="hidden" name="Reservation.Id" value="@Model.Reservation.Id" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Room</label>
+                <select name="Reservation.RoomId" class="form-select">
+                    @foreach (var item in Model.RoomOptions)
+                    {
+                        if (item.Value == Model.Reservation.RoomId.ToString())
+                        {
+                            <option value="@item.Value" selected>@item.Text</option>
+                        }
+                        else
+                        {
+                            <option value="@item.Value">@item.Text</option>
+                        }
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Created By (Employee)</label>
+                <select name="Reservation.UserId" class="form-select">
+                    @foreach (var item in Model.UserOptions)
+                    {
+                        if (item.Value == Model.Reservation.UserId.ToString())
+                        {
+                            <option value="@item.Value" selected>@item.Text</option>
+                        }
+                        else
+                        {
+                            <option value="@item.Value">@item.Text</option>
+                        }
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Check-In Date</label>
+                <input name="Reservation.CheckInDate"
+                       class="form-control"
+                       type="date"
+                       value="@Model.Reservation.CheckInDate.ToString("yyyy-MM-dd")" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Check-Out Date</label>
+                <input name="Reservation.CheckOutDate"
+                       class="form-control"
+                       type="date"
+                       value="@Model.Reservation.CheckOutDate.ToString("yyyy-MM-dd")" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Clients</label>
+                <div class="border rounded p-2" style="max-height: 200px; overflow-y: auto;">
+                    @foreach (var client in Model.ClientOptions)
+                    {
+                        if (client.Selected)
+                        {
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox"
+                                       name="SelectedClientIds" value="@client.Value" checked />
+                                <label class="form-check-label">@client.Text</label>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox"
+                                       name="SelectedClientIds" value="@client.Value" />
+                                <label class="form-check-label">@client.Text</label>
+                            </div>
+                        }
+                    }
+                </div>
+                <small class="text-muted">Select at least one client.</small>
+            </div>
+
+            @if (Model.Reservation.BreakfastIncluded)
+            {
+                <div class="mb-2 form-check">
+                    <input class="form-check-input" type="checkbox"
+                           name="Reservation.BreakfastIncluded" value="true" checked />
+                    <label class="form-check-label">Breakfast Included (+15 per person/night)</label>
+                </div>
+            }
+            else
+            {
+                <div class="mb-2 form-check">
+                    <input class="form-check-input" type="checkbox"
+                           name="Reservation.BreakfastIncluded" value="true" />
+                    <label class="form-check-label">Breakfast Included (+15 per person/night)</label>
+                </div>
+            }
+
+            @if (Model.Reservation.AllInclusive)
+            {
+                <div class="mb-3 form-check">
+                    <input class="form-check-input" type="checkbox"
+                           name="Reservation.AllInclusive" value="true" checked />
+                    <label class="form-check-label">All Inclusive (+40 per person/night)</label>
+                </div>
+            }
+            else
+            {
+                <div class="mb-3 form-check">
+                    <input class="form-check-input" type="checkbox"
+                           name="Reservation.AllInclusive" value="true" />
+                    <label class="form-check-label">All Inclusive (+40 per person/night)</label>
+                </div>
+            }
+
+            <div class="mt-3">
+                <input type="submit" value="Save Changes" class="btn btn-primary" />
+                <a asp-page="./Index" class="btn btn-secondary ms-2">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>
