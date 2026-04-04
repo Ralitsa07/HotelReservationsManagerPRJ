@@ -1,0 +1,656 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  commentId: T:HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  id: ReservationCreateViewModel
+  parent: HotelReservationsManager.ViewModels
+  children:
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+  langs:
+  - csharp
+  - vb
+  name: ReservationCreateViewModel
+  nameWithType: ReservationCreateViewModel
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  type: Class
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: ReservationCreateViewModel
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 6
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public class ReservationCreateViewModel
+    content.vb: Public Class ReservationCreateViewModel
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+  commentId: P:HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+  id: Reservation
+  parent: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: Reservation
+  nameWithType: ReservationCreateViewModel.Reservation
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+  type: Property
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Reservation
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 8
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public Reservation Reservation { get; set; }
+    parameters: []
+    return:
+      type: HotelReservationsManager.Models.Reservation
+    content.vb: Public Property Reservation As Reservation
+  overload: HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation*
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+  commentId: P:HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+  id: SelectedClientIds
+  parent: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: SelectedClientIds
+  nameWithType: ReservationCreateViewModel.SelectedClientIds
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+  type: Property
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: SelectedClientIds
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 10
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Please select at least one client.")]
+
+      public List<int> SelectedClientIds { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{System.Int32}
+    content.vb: >-
+      <Required(ErrorMessage:="Please select at least one client.")>
+
+      Public Property SelectedClientIds As List(Of Integer)
+  overload: HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Please select at least one client.
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+  commentId: P:HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+  id: RoomOptions
+  parent: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: RoomOptions
+  nameWithType: ReservationCreateViewModel.RoomOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+  type: Property
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: RoomOptions
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 13
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public List<SelectListItem> RoomOptions { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{Microsoft.AspNetCore.Mvc.Rendering.SelectListItem}
+    content.vb: Public Property RoomOptions As List(Of SelectListItem)
+  overload: HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions*
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+  commentId: P:HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+  id: UserOptions
+  parent: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: UserOptions
+  nameWithType: ReservationCreateViewModel.UserOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+  type: Property
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: UserOptions
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 14
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public List<SelectListItem> UserOptions { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{Microsoft.AspNetCore.Mvc.Rendering.SelectListItem}
+    content.vb: Public Property UserOptions As List(Of SelectListItem)
+  overload: HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions*
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions
+  commentId: P:HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions
+  id: ClientOptions
+  parent: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: ClientOptions
+  nameWithType: ReservationCreateViewModel.ClientOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions
+  type: Property
+  source:
+    remote:
+      path: ViewModels/ReservationCreateViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: ClientOptions
+    path: ViewModels/ReservationCreateViewModel.cs
+    startLine: 15
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public List<SelectListItem> ClientOptions { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.List{Microsoft.AspNetCore.Mvc.Rendering.SelectListItem}
+    content.vb: Public Property ClientOptions As List(Of SelectListItem)
+  overload: HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions*
+references:
+- uid: HotelReservationsManager.ViewModels
+  commentId: N:HotelReservationsManager.ViewModels
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.ViewModels
+  nameWithType: HotelReservationsManager.ViewModels
+  fullName: HotelReservationsManager.ViewModels
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation*
+  commentId: Overload:HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html#HotelReservationsManager_ViewModels_ReservationCreateViewModel_Reservation
+  name: Reservation
+  nameWithType: ReservationCreateViewModel.Reservation
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.Reservation
+- uid: HotelReservationsManager.Models.Reservation
+  commentId: T:HotelReservationsManager.Models.Reservation
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.Reservation.html
+  name: Reservation
+  nameWithType: Reservation
+  fullName: HotelReservationsManager.Models.Reservation
+- uid: HotelReservationsManager.Models
+  commentId: N:HotelReservationsManager.Models
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.Models
+  nameWithType: HotelReservationsManager.Models
+  fullName: HotelReservationsManager.Models
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds*
+  commentId: Overload:HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html#HotelReservationsManager_ViewModels_ReservationCreateViewModel_SelectedClientIds
+  name: SelectedClientIds
+  nameWithType: ReservationCreateViewModel.SelectedClientIds
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.SelectedClientIds
+- uid: System.Collections.Generic.List{System.Int32}
+  commentId: T:System.Collections.Generic.List{System.Int32}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<int>
+  nameWithType: List<int>
+  fullName: System.Collections.Generic.List<int>
+  nameWithType.vb: List(Of Integer)
+  fullName.vb: System.Collections.Generic.List(Of Integer)
+  name.vb: List(Of Integer)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions*
+  commentId: Overload:HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html#HotelReservationsManager_ViewModels_ReservationCreateViewModel_RoomOptions
+  name: RoomOptions
+  nameWithType: ReservationCreateViewModel.RoomOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.RoomOptions
+- uid: System.Collections.Generic.List{Microsoft.AspNetCore.Mvc.Rendering.SelectListItem}
+  commentId: T:System.Collections.Generic.List{Microsoft.AspNetCore.Mvc.Rendering.SelectListItem}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<SelectListItem>
+  nameWithType: List<SelectListItem>
+  fullName: System.Collections.Generic.List<Microsoft.AspNetCore.Mvc.Rendering.SelectListItem>
+  nameWithType.vb: List(Of SelectListItem)
+  fullName.vb: System.Collections.Generic.List(Of Microsoft.AspNetCore.Mvc.Rendering.SelectListItem)
+  name.vb: List(Of SelectListItem)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: Microsoft.AspNetCore.Mvc.Rendering.SelectListItem
+    name: SelectListItem
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.mvc.rendering.selectlistitem
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Microsoft.AspNetCore.Mvc.Rendering.SelectListItem
+    name: SelectListItem
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/microsoft.aspnetcore.mvc.rendering.selectlistitem
+  - name: )
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions*
+  commentId: Overload:HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html#HotelReservationsManager_ViewModels_ReservationCreateViewModel_UserOptions
+  name: UserOptions
+  nameWithType: ReservationCreateViewModel.UserOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.UserOptions
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions*
+  commentId: Overload:HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html#HotelReservationsManager_ViewModels_ReservationCreateViewModel_ClientOptions
+  name: ClientOptions
+  nameWithType: ReservationCreateViewModel.ClientOptions
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel.ClientOptions

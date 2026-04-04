@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager
+  commentId: N:HotelReservationsManager
+  id: HotelReservationsManager
+  children:
+  - HotelReservationsManager.DateOnlyModelBinder
+  - HotelReservationsManager.DateOnlyModelBinderProvider
+  - HotelReservationsManager.Program
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager
+  nameWithType: HotelReservationsManager
+  fullName: HotelReservationsManager
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.DateOnlyModelBinder
+  commentId: T:HotelReservationsManager.DateOnlyModelBinder
+  href: HotelReservationsManager.DateOnlyModelBinder.html
+  name: DateOnlyModelBinder
+  nameWithType: DateOnlyModelBinder
+  fullName: HotelReservationsManager.DateOnlyModelBinder
+- uid: HotelReservationsManager.DateOnlyModelBinderProvider
+  commentId: T:HotelReservationsManager.DateOnlyModelBinderProvider
+  href: HotelReservationsManager.DateOnlyModelBinderProvider.html
+  name: DateOnlyModelBinderProvider
+  nameWithType: DateOnlyModelBinderProvider
+  fullName: HotelReservationsManager.DateOnlyModelBinderProvider
+- uid: HotelReservationsManager.Program
+  commentId: T:HotelReservationsManager.Program
+  href: HotelReservationsManager.Program.html
+  name: Program
+  nameWithType: Program
+  fullName: HotelReservationsManager.Program

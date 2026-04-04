@@ -1,0 +1,116 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HotelReservationsManager</name>
+    </assembly>
+    <members>
+        <member name="T:HotelReservationsManager.DateOnlyModelBinder">
+            <summary>
+            Custom model binder for DateOnly type.
+            Required because ASP.NET Core does not bind DateOnly from HTML date inputs by default.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.DateOnlyModelBinderProvider">
+            <summary>
+            Provider that registers DateOnlyModelBinder for all DateOnly and DateOnly? properties.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Migrations.Auth.AddIdentity">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentity.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentity.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentity.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:HotelReservationsManager.Migrations.Auth.AddIdentityTables">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentityTables.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentityTables.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:HotelReservationsManager.Migrations.Auth.AddIdentityTables.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:HotelReservationsManager.Models.Client">
+            <summary>
+            Represents a hotel client. Stores personal details such as first and last name, mobile number, and email address, 
+            along with a flag indicating wether the client is an adult. Maintance a collection of reservations thorugh <see cref="T:HotelReservationsManager.Models.ReservationClient"/>.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Models.HotelReservationsManagerContext">
+            <summary>
+            Represents the primary Entity Framework database context for the Hotel Reservations Manager application.
+            Exposes <see cref="T:Microsoft.EntityFrameworkCore.DbSet`1"/> collections for <see cref="T:HotelReservationsManager.Models.Client"/>, <see cref="T:HotelReservationsManager.Models.Reservation"/>, <see cref="T:HotelReservationsManager.Models.ReservationClient"/>,
+            <see cref="T:HotelReservationsManager.Models.Room"/>, and <see cref="T:HotelReservationsManager.Models.User"/>. Configures entity relationships, primary keys, and delete behaviors through the Fluent API
+            in <see cref="M:HotelReservationsManager.Models.HotelReservationsManagerContext.OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)"/>.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Models.Reservation">
+            <summary>
+            Represents a hotel reservation. Stores check-in and check-out dates, wether breakfast or all-inclusive is included, and the total amount due.
+            Linked to a specific <see cref="P:HotelReservationsManager.Models.Reservation.Room"/> and the <see cref="P:HotelReservationsManager.Models.Reservation.User"/> who created the reservation, and maintance a collection of associated clients 
+            through <see cref="T:HotelReservationsManager.Models.ReservationClient"/>.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Models.ReservationClient">
+            <summary>
+            Represents the many-to-many relationship between <see cref="P:HotelReservationsManager.Models.ReservationClient.Reservation"/> and <see cref="P:HotelReservationsManager.Models.ReservationClient.Client"/>. Each record uniquely links a client to 
+            a reservation, enforced by a composite unique index on <see cref="P:HotelReservationsManager.Models.ReservationClient.ReservationId"/> and <see cref="P:HotelReservationsManager.Models.ReservationClient.ClientId"/>.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Models.Room">
+            <summary>
+            Represents a hotel room, Stores details such as capacity, type, room number, and a separate pre-night prices for adults and children.
+            Tracks aviability through flag indicating wether the room is currently free, and maintains a collection of associated <see cref="T:HotelReservationsManager.Models.Reservation"/> records.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Models.User">
+            <summary>
+            Represents a system user (employee). Stores personal and employment details
+            such as full name, EGN, mobile number, email, hire date, and an optional
+            release date for employees who are no longer active. Enforces uniqueness on
+            both username and EGN. Distinguishes between regular employees and administrators
+            via the <see cref="P:HotelReservationsManager.Models.User.IsAdmin"/> flag, and tracks account status through
+            <see cref="P:HotelReservationsManager.Models.User.IsActive"/>. Maintains a collection of <see cref="T:HotelReservationsManager.Models.Reservation"/>
+            records created by the user.    `
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Pages_Clients.DetailsModel">
+            <summary>
+            Shows client details and a paginated list of all reservations made by this client.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Pages_Clients.IndexModel">
+            <summary>
+            Displays a paginated and filterable list of all hotel clients.
+            Accessible by all authenticated users.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Pages_Reservations.CreateModel">
+            <summary>
+            Handles creation of a new reservation.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Pages_Rooms.IndexModel">
+            <summary>
+            Displays a paginated and filterable list of hotel rooms.
+            Supports filtering by capacity, room type, and availability.
+            All authenticated users can view rooms; only admins can create/edit/delete.
+            </summary>
+        </member>
+        <member name="T:HotelReservationsManager.Pages_Users.IndexModel">
+            <summary>
+            Displays a paginated and filterable list of all hotel employees.
+            Only accessible by administrators.
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,512 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.ViewModels.LoginViewModel
+  commentId: T:HotelReservationsManager.ViewModels.LoginViewModel
+  id: LoginViewModel
+  parent: HotelReservationsManager.ViewModels
+  children:
+  - HotelReservationsManager.ViewModels.LoginViewModel.Email
+  - HotelReservationsManager.ViewModels.LoginViewModel.Password
+  - HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+  langs:
+  - csharp
+  - vb
+  name: LoginViewModel
+  nameWithType: LoginViewModel
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel
+  type: Class
+  source:
+    remote:
+      path: ViewModels/LoginViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: LoginViewModel
+    path: ViewModels/LoginViewModel.cs
+    startLine: 4
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: public class LoginViewModel
+    content.vb: Public Class LoginViewModel
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.Email
+  commentId: P:HotelReservationsManager.ViewModels.LoginViewModel.Email
+  id: Email
+  parent: HotelReservationsManager.ViewModels.LoginViewModel
+  langs:
+  - csharp
+  - vb
+  name: Email
+  nameWithType: LoginViewModel.Email
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.Email
+  type: Property
+  source:
+    remote:
+      path: ViewModels/LoginViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Email
+    path: ViewModels/LoginViewModel.cs
+    startLine: 6
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Email is required")]
+
+      [EmailAddress(ErrorMessage = "Invalid email address")]
+
+      [Display(Name = "Email")]
+
+      public string Email { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <Required(ErrorMessage:="Email is required")>
+
+      <EmailAddress(ErrorMessage:="Invalid email address")>
+
+      <Display(Name:="Email")>
+
+      Public Property Email As String
+  overload: HotelReservationsManager.ViewModels.LoginViewModel.Email*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Email is required
+  - type: System.ComponentModel.DataAnnotations.EmailAddressAttribute
+    ctor: System.ComponentModel.DataAnnotations.EmailAddressAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Invalid email address
+  - type: System.ComponentModel.DataAnnotations.DisplayAttribute
+    ctor: System.ComponentModel.DataAnnotations.DisplayAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Name
+      type: System.String
+      value: Email
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.Password
+  commentId: P:HotelReservationsManager.ViewModels.LoginViewModel.Password
+  id: Password
+  parent: HotelReservationsManager.ViewModels.LoginViewModel
+  langs:
+  - csharp
+  - vb
+  name: Password
+  nameWithType: LoginViewModel.Password
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.Password
+  type: Property
+  source:
+    remote:
+      path: ViewModels/LoginViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Password
+    path: ViewModels/LoginViewModel.cs
+    startLine: 11
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Password is required")]
+
+      [DataType(DataType.Password)]
+
+      [Display(Name = "Password")]
+
+      public string Password { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <Required(ErrorMessage:="Password is required")>
+
+      <DataType(DataType.Password)>
+
+      <Display(Name:="Password")>
+
+      Public Property Password As String
+  overload: HotelReservationsManager.ViewModels.LoginViewModel.Password*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Password is required
+  - type: System.ComponentModel.DataAnnotations.DataTypeAttribute
+    ctor: System.ComponentModel.DataAnnotations.DataTypeAttribute.#ctor(System.ComponentModel.DataAnnotations.DataType)
+    arguments:
+    - type: System.ComponentModel.DataAnnotations.DataType
+      value: 11
+  - type: System.ComponentModel.DataAnnotations.DisplayAttribute
+    ctor: System.ComponentModel.DataAnnotations.DisplayAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Name
+      type: System.String
+      value: Password
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+  commentId: P:HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+  id: RememberMe
+  parent: HotelReservationsManager.ViewModels.LoginViewModel
+  langs:
+  - csharp
+  - vb
+  name: RememberMe
+  nameWithType: LoginViewModel.RememberMe
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+  type: Property
+  source:
+    remote:
+      path: ViewModels/LoginViewModel.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: RememberMe
+    path: ViewModels/LoginViewModel.cs
+    startLine: 16
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.ViewModels
+  syntax:
+    content: >-
+      [Display(Name = "Remember me")]
+
+      public bool RememberMe { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Display(Name:="Remember me")>
+
+      Public Property RememberMe As Boolean
+  overload: HotelReservationsManager.ViewModels.LoginViewModel.RememberMe*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.DisplayAttribute
+    ctor: System.ComponentModel.DataAnnotations.DisplayAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: Name
+      type: System.String
+      value: Remember me
+references:
+- uid: HotelReservationsManager.ViewModels
+  commentId: N:HotelReservationsManager.ViewModels
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.ViewModels
+  nameWithType: HotelReservationsManager.ViewModels
+  fullName: HotelReservationsManager.ViewModels
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.Email*
+  commentId: Overload:HotelReservationsManager.ViewModels.LoginViewModel.Email
+  href: HotelReservationsManager.ViewModels.LoginViewModel.html#HotelReservationsManager_ViewModels_LoginViewModel_Email
+  name: Email
+  nameWithType: LoginViewModel.Email
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.Email
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.Password*
+  commentId: Overload:HotelReservationsManager.ViewModels.LoginViewModel.Password
+  href: HotelReservationsManager.ViewModels.LoginViewModel.html#HotelReservationsManager_ViewModels_LoginViewModel_Password
+  name: Password
+  nameWithType: LoginViewModel.Password
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.Password
+- uid: HotelReservationsManager.ViewModels.LoginViewModel.RememberMe*
+  commentId: Overload:HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+  href: HotelReservationsManager.ViewModels.LoginViewModel.html#HotelReservationsManager_ViewModels_LoginViewModel_RememberMe
+  name: RememberMe
+  nameWithType: LoginViewModel.RememberMe
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel.RememberMe
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean

@@ -1,0 +1,61 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.ViewModels
+  commentId: N:HotelReservationsManager.ViewModels
+  id: HotelReservationsManager.ViewModels
+  children:
+  - HotelReservationsManager.ViewModels.LoginViewModel
+  - HotelReservationsManager.ViewModels.RegisterViewModel
+  - HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.ViewModels
+  nameWithType: HotelReservationsManager.ViewModels
+  fullName: HotelReservationsManager.ViewModels
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.ViewModels.LoginViewModel
+  commentId: T:HotelReservationsManager.ViewModels.LoginViewModel
+  parent: HotelReservationsManager.ViewModels
+  href: HotelReservationsManager.ViewModels.LoginViewModel.html
+  name: LoginViewModel
+  nameWithType: LoginViewModel
+  fullName: HotelReservationsManager.ViewModels.LoginViewModel
+- uid: HotelReservationsManager.ViewModels.RegisterViewModel
+  commentId: T:HotelReservationsManager.ViewModels.RegisterViewModel
+  parent: HotelReservationsManager.ViewModels
+  href: HotelReservationsManager.ViewModels.RegisterViewModel.html
+  name: RegisterViewModel
+  nameWithType: RegisterViewModel
+  fullName: HotelReservationsManager.ViewModels.RegisterViewModel
+- uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  commentId: T:HotelReservationsManager.ViewModels.ReservationCreateViewModel
+  href: HotelReservationsManager.ViewModels.ReservationCreateViewModel.html
+  name: ReservationCreateViewModel
+  nameWithType: ReservationCreateViewModel
+  fullName: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+- uid: HotelReservationsManager.ViewModels
+  commentId: N:HotelReservationsManager.ViewModels
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.ViewModels
+  nameWithType: HotelReservationsManager.ViewModels
+  fullName: HotelReservationsManager.ViewModels
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.ViewModels
+    name: ViewModels
+    href: HotelReservationsManager.ViewModels.html

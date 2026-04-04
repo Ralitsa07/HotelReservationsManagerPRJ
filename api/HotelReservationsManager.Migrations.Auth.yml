@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Migrations.Auth
+  commentId: N:HotelReservationsManager.Migrations.Auth
+  id: HotelReservationsManager.Migrations.Auth
+  children:
+  - HotelReservationsManager.Migrations.Auth.AddIdentity
+  - HotelReservationsManager.Migrations.Auth.AddIdentityTables
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Migrations.Auth
+  nameWithType: HotelReservationsManager.Migrations.Auth
+  fullName: HotelReservationsManager.Migrations.Auth
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Migrations.Auth.AddIdentity
+  commentId: T:HotelReservationsManager.Migrations.Auth.AddIdentity
+  href: HotelReservationsManager.Migrations.Auth.AddIdentity.html
+  name: AddIdentity
+  nameWithType: AddIdentity
+  fullName: HotelReservationsManager.Migrations.Auth.AddIdentity
+- uid: HotelReservationsManager.Migrations.Auth.AddIdentityTables
+  commentId: T:HotelReservationsManager.Migrations.Auth.AddIdentityTables
+  href: HotelReservationsManager.Migrations.Auth.AddIdentityTables.html
+  name: AddIdentityTables
+  nameWithType: AddIdentityTables
+  fullName: HotelReservationsManager.Migrations.Auth.AddIdentityTables

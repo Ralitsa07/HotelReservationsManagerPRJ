@@ -11,6 +11,16 @@
       }
     },
     {
+      "type": "Conceptual",
+      "source_relative_path": "README.md",
+      "output": {
+        ".html": {
+          "relative_path": "README.html"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "ManagedReference",
       "source_relative_path": "api/HotelReservationsManager.DateOnlyModelBinder.yml",
       "output": {
@@ -874,6 +884,216 @@
       "output": {
         ".html": {
           "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/@playwright/test/README.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/@playwright/test/README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/README.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/SKILL.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/SKILL.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/element-attributes.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/element-attributes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/playwright-tests.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/playwright-tests.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/request-mocking.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/request-mocking.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/running-code.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/running-code.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/session-management.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/session-management.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/storage-state.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/storage-state.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/test-generation.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/test-generation.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/tracing.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/tracing.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/video-recording.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/cli-client/skill/references/video-recording.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright-core/lib/tools/trace/SKILL.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright-core/lib/tools/trace/SKILL.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/README.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-coverage.prompt.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-coverage.prompt.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-generate.prompt.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-generate.prompt.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-generator.agent.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-generator.agent.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-heal.prompt.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-heal.prompt.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-healer.agent.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-healer.agent.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-plan.prompt.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-plan.prompt.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "node_modules/playwright/lib/agents/playwright-test-planner.agent.md",
+      "output": {
+        ".html": {
+          "relative_path": "node_modules/playwright/lib/agents/playwright-test-planner.agent.html"
         }
       },
       "version": ""

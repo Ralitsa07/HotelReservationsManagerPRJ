@@ -1,0 +1,188 @@
+### YamlMime:TableOfContent
+items:
+- uid: HotelReservationsManager
+  name: HotelReservationsManager
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.DateOnlyModelBinder
+    name: DateOnlyModelBinder
+    type: Class
+  - uid: HotelReservationsManager.DateOnlyModelBinderProvider
+    name: DateOnlyModelBinderProvider
+    type: Class
+  - uid: HotelReservationsManager.Program
+    name: Program
+    type: Class
+- uid: HotelReservationsManager.Migrations.Auth
+  name: HotelReservationsManager.Migrations.Auth
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Migrations.Auth.AddIdentity
+    name: AddIdentity
+    type: Class
+  - uid: HotelReservationsManager.Migrations.Auth.AddIdentityTables
+    name: AddIdentityTables
+    type: Class
+- uid: HotelReservationsManager.Models
+  name: HotelReservationsManager.Models
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Models.ApplicationUser
+    name: ApplicationUser
+    type: Class
+  - uid: HotelReservationsManager.Models.AuthDbContext
+    name: AuthDbContext
+    type: Class
+  - uid: HotelReservationsManager.Models.Client
+    name: Client
+    type: Class
+  - uid: HotelReservationsManager.Models.HotelReservationsManagerContext
+    name: HotelReservationsManagerContext
+    type: Class
+  - uid: HotelReservationsManager.Models.Reservation
+    name: Reservation
+    type: Class
+  - uid: HotelReservationsManager.Models.ReservationClient
+    name: ReservationClient
+    type: Class
+  - uid: HotelReservationsManager.Models.Room
+    name: Room
+    type: Class
+  - uid: HotelReservationsManager.Models.User
+    name: User
+    type: Class
+- uid: HotelReservationsManager.Pages
+  name: HotelReservationsManager.Pages
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages.ErrorModel
+    name: ErrorModel
+    type: Class
+  - uid: HotelReservationsManager.Pages.IndexModel
+    name: IndexModel
+    type: Class
+  - uid: HotelReservationsManager.Pages.PrivacyModel
+    name: PrivacyModel
+    type: Class
+- uid: HotelReservationsManager.Pages.Account
+  name: HotelReservationsManager.Pages.Account
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages.Account.LoginModel
+    name: LoginModel
+    type: Class
+  - uid: HotelReservationsManager.Pages.Account.LogoutModel
+    name: LogoutModel
+    type: Class
+  - uid: HotelReservationsManager.Pages.Account.RegisterModel
+    name: RegisterModel
+    type: Class
+- uid: HotelReservationsManager.Pages_Clients
+  name: HotelReservationsManager.Pages_Clients
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages_Clients.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Clients.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Clients.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Clients.EditModel
+    name: EditModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Clients.IndexModel
+    name: IndexModel
+    type: Class
+- uid: HotelReservationsManager.Pages_ReservationClients
+  name: HotelReservationsManager.Pages_ReservationClients
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages_ReservationClients.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_ReservationClients.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_ReservationClients.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_ReservationClients.EditModel
+    name: EditModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_ReservationClients.IndexModel
+    name: IndexModel
+    type: Class
+- uid: HotelReservationsManager.Pages_Reservations
+  name: HotelReservationsManager.Pages_Reservations
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages_Reservations.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Reservations.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Reservations.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Reservations.EditModel
+    name: EditModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Reservations.IndexModel
+    name: IndexModel
+    type: Class
+- uid: HotelReservationsManager.Pages_Rooms
+  name: HotelReservationsManager.Pages_Rooms
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages_Rooms.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Rooms.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Rooms.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Rooms.EditModel
+    name: EditModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Rooms.IndexModel
+    name: IndexModel
+    type: Class
+- uid: HotelReservationsManager.Pages_Users
+  name: HotelReservationsManager.Pages_Users
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.Pages_Users.CreateModel
+    name: CreateModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Users.DeleteModel
+    name: DeleteModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Users.DetailsModel
+    name: DetailsModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Users.EditModel
+    name: EditModel
+    type: Class
+  - uid: HotelReservationsManager.Pages_Users.IndexModel
+    name: IndexModel
+    type: Class
+- uid: HotelReservationsManager.ViewModels
+  name: HotelReservationsManager.ViewModels
+  type: Namespace
+  items:
+  - uid: HotelReservationsManager.ViewModels.LoginViewModel
+    name: LoginViewModel
+    type: Class
+  - uid: HotelReservationsManager.ViewModels.RegisterViewModel
+    name: RegisterViewModel
+    type: Class
+  - uid: HotelReservationsManager.ViewModels.ReservationCreateViewModel
+    name: ReservationCreateViewModel
+    type: Class
+memberLayout: SamePage

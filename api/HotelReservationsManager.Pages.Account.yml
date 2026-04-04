@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Pages.Account
+  commentId: N:HotelReservationsManager.Pages.Account
+  id: HotelReservationsManager.Pages.Account
+  children:
+  - HotelReservationsManager.Pages.Account.LoginModel
+  - HotelReservationsManager.Pages.Account.LogoutModel
+  - HotelReservationsManager.Pages.Account.RegisterModel
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Pages.Account
+  nameWithType: HotelReservationsManager.Pages.Account
+  fullName: HotelReservationsManager.Pages.Account
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Pages.Account.LoginModel
+  commentId: T:HotelReservationsManager.Pages.Account.LoginModel
+  href: HotelReservationsManager.Pages.Account.LoginModel.html
+  name: LoginModel
+  nameWithType: LoginModel
+  fullName: HotelReservationsManager.Pages.Account.LoginModel
+- uid: HotelReservationsManager.Pages.Account.LogoutModel
+  commentId: T:HotelReservationsManager.Pages.Account.LogoutModel
+  href: HotelReservationsManager.Pages.Account.LogoutModel.html
+  name: LogoutModel
+  nameWithType: LogoutModel
+  fullName: HotelReservationsManager.Pages.Account.LogoutModel
+- uid: HotelReservationsManager.Pages.Account.RegisterModel
+  commentId: T:HotelReservationsManager.Pages.Account.RegisterModel
+  href: HotelReservationsManager.Pages.Account.RegisterModel.html
+  name: RegisterModel
+  nameWithType: RegisterModel
+  fullName: HotelReservationsManager.Pages.Account.RegisterModel

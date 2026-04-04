@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HotelReservationsManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7dcc1d65f5e54f17d8c083115f4f13d4dbb22a67")]
 [assembly: System.Reflection.AssemblyProductAttribute("HotelReservationsManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HotelReservationsManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

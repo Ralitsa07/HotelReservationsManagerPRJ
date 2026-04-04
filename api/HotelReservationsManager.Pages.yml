@@ -1,0 +1,37 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Pages
+  commentId: N:HotelReservationsManager.Pages
+  id: HotelReservationsManager.Pages
+  children:
+  - HotelReservationsManager.Pages.ErrorModel
+  - HotelReservationsManager.Pages.IndexModel
+  - HotelReservationsManager.Pages.PrivacyModel
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Pages
+  nameWithType: HotelReservationsManager.Pages
+  fullName: HotelReservationsManager.Pages
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Pages.ErrorModel
+  commentId: T:HotelReservationsManager.Pages.ErrorModel
+  href: HotelReservationsManager.Pages.ErrorModel.html
+  name: ErrorModel
+  nameWithType: ErrorModel
+  fullName: HotelReservationsManager.Pages.ErrorModel
+- uid: HotelReservationsManager.Pages.IndexModel
+  commentId: T:HotelReservationsManager.Pages.IndexModel
+  href: HotelReservationsManager.Pages.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: HotelReservationsManager.Pages.IndexModel
+- uid: HotelReservationsManager.Pages.PrivacyModel
+  commentId: T:HotelReservationsManager.Pages.PrivacyModel
+  href: HotelReservationsManager.Pages.PrivacyModel.html
+  name: PrivacyModel
+  nameWithType: PrivacyModel
+  fullName: HotelReservationsManager.Pages.PrivacyModel

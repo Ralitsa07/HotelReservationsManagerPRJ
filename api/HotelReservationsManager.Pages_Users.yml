@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Pages_Users
+  commentId: N:HotelReservationsManager.Pages_Users
+  id: HotelReservationsManager.Pages_Users
+  children:
+  - HotelReservationsManager.Pages_Users.CreateModel
+  - HotelReservationsManager.Pages_Users.DeleteModel
+  - HotelReservationsManager.Pages_Users.DetailsModel
+  - HotelReservationsManager.Pages_Users.EditModel
+  - HotelReservationsManager.Pages_Users.IndexModel
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Pages_Users
+  nameWithType: HotelReservationsManager.Pages_Users
+  fullName: HotelReservationsManager.Pages_Users
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Pages_Users.CreateModel
+  commentId: T:HotelReservationsManager.Pages_Users.CreateModel
+  href: HotelReservationsManager.Pages_Users.CreateModel.html
+  name: CreateModel
+  nameWithType: CreateModel
+  fullName: HotelReservationsManager.Pages_Users.CreateModel
+- uid: HotelReservationsManager.Pages_Users.DeleteModel
+  commentId: T:HotelReservationsManager.Pages_Users.DeleteModel
+  href: HotelReservationsManager.Pages_Users.DeleteModel.html
+  name: DeleteModel
+  nameWithType: DeleteModel
+  fullName: HotelReservationsManager.Pages_Users.DeleteModel
+- uid: HotelReservationsManager.Pages_Users.DetailsModel
+  commentId: T:HotelReservationsManager.Pages_Users.DetailsModel
+  href: HotelReservationsManager.Pages_Users.DetailsModel.html
+  name: DetailsModel
+  nameWithType: DetailsModel
+  fullName: HotelReservationsManager.Pages_Users.DetailsModel
+- uid: HotelReservationsManager.Pages_Users.EditModel
+  commentId: T:HotelReservationsManager.Pages_Users.EditModel
+  href: HotelReservationsManager.Pages_Users.EditModel.html
+  name: EditModel
+  nameWithType: EditModel
+  fullName: HotelReservationsManager.Pages_Users.EditModel
+- uid: HotelReservationsManager.Pages_Users.IndexModel
+  commentId: T:HotelReservationsManager.Pages_Users.IndexModel
+  href: HotelReservationsManager.Pages_Users.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: HotelReservationsManager.Pages_Users.IndexModel

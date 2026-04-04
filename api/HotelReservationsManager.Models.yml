@@ -1,0 +1,101 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Models
+  commentId: N:HotelReservationsManager.Models
+  id: HotelReservationsManager.Models
+  children:
+  - HotelReservationsManager.Models.ApplicationUser
+  - HotelReservationsManager.Models.AuthDbContext
+  - HotelReservationsManager.Models.Client
+  - HotelReservationsManager.Models.HotelReservationsManagerContext
+  - HotelReservationsManager.Models.Reservation
+  - HotelReservationsManager.Models.ReservationClient
+  - HotelReservationsManager.Models.Room
+  - HotelReservationsManager.Models.User
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Models
+  nameWithType: HotelReservationsManager.Models
+  fullName: HotelReservationsManager.Models
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Models.ApplicationUser
+  commentId: T:HotelReservationsManager.Models.ApplicationUser
+  href: HotelReservationsManager.Models.ApplicationUser.html
+  name: ApplicationUser
+  nameWithType: ApplicationUser
+  fullName: HotelReservationsManager.Models.ApplicationUser
+- uid: HotelReservationsManager.Models.AuthDbContext
+  commentId: T:HotelReservationsManager.Models.AuthDbContext
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.AuthDbContext.html
+  name: AuthDbContext
+  nameWithType: AuthDbContext
+  fullName: HotelReservationsManager.Models.AuthDbContext
+- uid: HotelReservationsManager.Models.Client
+  commentId: T:HotelReservationsManager.Models.Client
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.Client.html
+  name: Client
+  nameWithType: Client
+  fullName: HotelReservationsManager.Models.Client
+- uid: HotelReservationsManager.Models.HotelReservationsManagerContext
+  commentId: T:HotelReservationsManager.Models.HotelReservationsManagerContext
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.HotelReservationsManagerContext.html
+  name: HotelReservationsManagerContext
+  nameWithType: HotelReservationsManagerContext
+  fullName: HotelReservationsManager.Models.HotelReservationsManagerContext
+- uid: HotelReservationsManager.Models.Reservation
+  commentId: T:HotelReservationsManager.Models.Reservation
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.Reservation.html
+  name: Reservation
+  nameWithType: Reservation
+  fullName: HotelReservationsManager.Models.Reservation
+- uid: HotelReservationsManager.Models.ReservationClient
+  commentId: T:HotelReservationsManager.Models.ReservationClient
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.ReservationClient.html
+  name: ReservationClient
+  nameWithType: ReservationClient
+  fullName: HotelReservationsManager.Models.ReservationClient
+- uid: HotelReservationsManager.Models.Room
+  commentId: T:HotelReservationsManager.Models.Room
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.Room.html
+  name: Room
+  nameWithType: Room
+  fullName: HotelReservationsManager.Models.Room
+- uid: HotelReservationsManager.Models.User
+  commentId: T:HotelReservationsManager.Models.User
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.User.html
+  name: User
+  nameWithType: User
+  fullName: HotelReservationsManager.Models.User
+- uid: HotelReservationsManager.Models
+  commentId: N:HotelReservationsManager.Models
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.Models
+  nameWithType: HotelReservationsManager.Models
+  fullName: HotelReservationsManager.Models
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html

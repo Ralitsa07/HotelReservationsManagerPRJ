@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Hotel Reservations Manager | Hotel </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Hotel Reservations Manager | Hotel ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Ralitsa07/HotelReservationsManagerPRJ/blob/main/README.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="Hotel">
+            Hotel
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="hotel-reservations-manager">Hotel Reservations Manager</h1>
+
+<p>ASP.NET Core уеб приложение за управление на хотелски резервации. Изградено с Razor Pages, Entity Framework Core и SQL Server.</p>
+<hr>
+<h2 id="изисквания">Изисквания</h2>
+<p>Преди да стартираш проекта, увери се, че имаш инсталирано:</p>
+<ul>
+<li><a href="https://dotnet.microsoft.com/download/dotnet/8.0">.NET 8 SDK</a></li>
+<li><a href="https://www.microsoft.com/en-us/sql-server/sql-server-downloads">SQL Server</a> или <strong>SQL Server LocalDB</strong> (включен с Visual Studio)</li>
+<li><a href="https://visualstudio.microsoft.com/">Visual Studio 2022</a> или <a href="https://code.visualstudio.com/">VS Code</a> с C# разширение</li>
+</ul>
+<hr>
+<h2 id="настройка-на-базата-данни">Настройка на базата данни</h2>
+<p>Проектът използва SQL Server. Имаш два начина да настроиш базата:</p>
+<h3 id="вариант-1--чрез-sql-скрипт-препоръчително">Вариант 1 — Чрез SQL скрипт (препоръчително)</h3>
+<ol>
+<li>Отвори <strong>SQL Server Management Studio (SSMS)</strong> или <strong>Azure Data Studio</strong></li>
+<li>Свържи се към своя SQL Server (или <code>(localdb)\MSSQLLocalDB</code> ако ползваш LocalDB)</li>
+<li>Отвори файла <code>Hotel_Reservations_Manager.sql</code> от репото</li>
+<li>Изпълни скрипта с <strong>F5</strong> — той ще създаде базата и всички таблици автоматично</li>
+</ol>
+<h3 id="вариант-2--чрез-entity-framework-migrations">Вариант 2 — Чрез Entity Framework Migrations</h3>
+<p>Отвори терминал в папката на проекта и изпълни:</p>
+<pre><code class="lang-bash">dotnet ef database update --context HotelReservationsManagerContext
+dotnet ef database update --context AuthDbContext
+</code></pre>
+<hr>
+<h2 id="конфигурация-на-connection-string">Конфигурация на connection string</h2>
+<p>Отвори файла <code>appsettings.json</code> и провери connection string-а:</p>
+<pre><code class="lang-json">&quot;ConnectionStrings&quot;: {
+  &quot;HotelReservationsManagerContext&quot;: &quot;Server=(localdb)\\MSSQLLocalDB;Database=Hotel_Reservations_Manager;Trusted_Connection=True;TrustServerCertificate=True;MultipleActiveResultSets=true&quot;
+}
+</code></pre>
+<p><strong>Ако ползваш LocalDB</strong> — не се налага промяна.</p>
+<p><strong>Ако ползваш пълен SQL Server</strong> — промени <code>Server=(localdb)\\MSSQLLocalDB</code> с адреса на своя сървър, например:</p>
+<pre><code class="lang-json">&quot;Server=localhost;Database=Hotel_Reservations_Manager;User Id=sa;Password=ТВОЯТА_ПАРОЛА;TrustServerCertificate=True;&quot;
+</code></pre>
+<hr>
+<h2 id="стартиране-на-проекта">Стартиране на проекта</h2>
+<h3 id="с-visual-studio">С Visual Studio</h3>
+<ol>
+<li>Отвори <code>HotelReservationsManager.sln</code></li>
+<li>Натисни <strong>F5</strong> или бутона ▶ Run</li>
+</ol>
+<h3 id="с-командния-ред">С командния ред</h3>
+<pre><code class="lang-bash">cd HotelReservationsManager
+dotnet run
+</code></pre>
+<p>След стартиране приложението ще е достъпно на <code>https://localhost:5001</code> (или порта показан в конзолата).</p>
+<hr>
+<h2 id="вход-в-системата">Вход в системата</h2>
+<p>При първо стартиране автоматично се създава администраторски акаунт:</p>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Стойност</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email</td>
+<td><code>admin@hotel.com</code></td>
+</tr>
+<tr>
+<td>Парола</td>
+<td><code>Admin123!</code></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="функционалности">Функционалности</h2>
+<table>
+<thead>
+<tr>
+<th>Функция</th>
+<th>Admin</th>
+<th>Служител</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Управление на потребители (CRUD)</td>
+<td>✅</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Управление на стаи (CRUD)</td>
+<td>✅</td>
+<td>само преглед</td>
+</tr>
+<tr>
+<td>Управление на клиенти (CRUD)</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Управление на резервации (CRUD)</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>Изтриване на клиенти</td>
+<td>✅</td>
+<td>❌</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="структура-на-проекта">Структура на проекта</h2>
+<pre><code>HotelReservationsManager/
+├── Models/                  # Entity класове и DbContext
+├── Pages/
+│   ├── Account/             # Login, Logout, Register
+│   ├── Clients/             # CRUD за клиенти
+│   ├── Rooms/               # CRUD за стаи
+│   ├── Reservations/        # CRUD за резервации
+│   ├── Users/               # CRUD за потребители
+│   └── Shared/              # Layout и частични изгледи
+├── ViewModels/              # ViewModel класове
+├── Migrations/              # EF Core миграции
+├── Program.cs               # Конфигурация и middleware
+└── appsettings.json         # Настройки на приложението
+</code></pre>
+<hr>
+<h2 id="често-срещани-проблеми">Често срещани проблеми</h2>
+<p><strong>Грешка при стартиране — не може да се свърже с базата:</strong></p>
+<ul>
+<li>Провери дали SQL Server / LocalDB е стартиран</li>
+<li>Провери connection string-а в <code>appsettings.json</code></li>
+</ul>
+<p><strong>LocalDB не е инсталиран:</strong></p>
+<ul>
+<li>Инсталирай го чрез Visual Studio Installer → Individual Components → „SQL Server Express LocalDB&quot;</li>
+<li>Или изтегли го директно от <a href="https://www.microsoft.com/en-us/sql-server/sql-server-downloads">Microsoft</a> (Express edition)</li>
+</ul>
+<p><strong>Портът е зает:</strong></p>
+<ul>
+<li>Промени порта в <code>Properties/launchSettings.json</code></li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Ralitsa07/HotelReservationsManagerPRJ/blob/main/README.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

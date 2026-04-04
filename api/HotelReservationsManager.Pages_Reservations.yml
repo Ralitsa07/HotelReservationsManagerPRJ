@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Pages_Reservations
+  commentId: N:HotelReservationsManager.Pages_Reservations
+  id: HotelReservationsManager.Pages_Reservations
+  children:
+  - HotelReservationsManager.Pages_Reservations.CreateModel
+  - HotelReservationsManager.Pages_Reservations.DeleteModel
+  - HotelReservationsManager.Pages_Reservations.DetailsModel
+  - HotelReservationsManager.Pages_Reservations.EditModel
+  - HotelReservationsManager.Pages_Reservations.IndexModel
+  langs:
+  - csharp
+  - vb
+  name: HotelReservationsManager.Pages_Reservations
+  nameWithType: HotelReservationsManager.Pages_Reservations
+  fullName: HotelReservationsManager.Pages_Reservations
+  type: Namespace
+  assemblies:
+  - HotelReservationsManager
+references:
+- uid: HotelReservationsManager.Pages_Reservations.CreateModel
+  commentId: T:HotelReservationsManager.Pages_Reservations.CreateModel
+  href: HotelReservationsManager.Pages_Reservations.CreateModel.html
+  name: CreateModel
+  nameWithType: CreateModel
+  fullName: HotelReservationsManager.Pages_Reservations.CreateModel
+- uid: HotelReservationsManager.Pages_Reservations.DeleteModel
+  commentId: T:HotelReservationsManager.Pages_Reservations.DeleteModel
+  href: HotelReservationsManager.Pages_Reservations.DeleteModel.html
+  name: DeleteModel
+  nameWithType: DeleteModel
+  fullName: HotelReservationsManager.Pages_Reservations.DeleteModel
+- uid: HotelReservationsManager.Pages_Reservations.DetailsModel
+  commentId: T:HotelReservationsManager.Pages_Reservations.DetailsModel
+  href: HotelReservationsManager.Pages_Reservations.DetailsModel.html
+  name: DetailsModel
+  nameWithType: DetailsModel
+  fullName: HotelReservationsManager.Pages_Reservations.DetailsModel
+- uid: HotelReservationsManager.Pages_Reservations.EditModel
+  commentId: T:HotelReservationsManager.Pages_Reservations.EditModel
+  href: HotelReservationsManager.Pages_Reservations.EditModel.html
+  name: EditModel
+  nameWithType: EditModel
+  fullName: HotelReservationsManager.Pages_Reservations.EditModel
+- uid: HotelReservationsManager.Pages_Reservations.IndexModel
+  commentId: T:HotelReservationsManager.Pages_Reservations.IndexModel
+  href: HotelReservationsManager.Pages_Reservations.IndexModel.html
+  name: IndexModel
+  nameWithType: IndexModel
+  fullName: HotelReservationsManager.Pages_Reservations.IndexModel

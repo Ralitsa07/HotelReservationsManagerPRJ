@@ -28,13 +28,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\HotelReservationsManager.h6r5rlk257.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-2UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1142"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY=\u0022"},{"Name":"Last-Modified","Value":"Fri, 20 Mar 2026 12:38:52 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1142"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY=\u0022"},{"Name":"Last-Modified","Value":"Sat, 04 Apr 2026 10:36:42 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/HotelReservationsManager/HotelReservationsManager.h6r5rlk257.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\HotelReservationsManager.h6r5rlk257.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"h6r5rlk257"},{"Name":"integrity","Value":"sha256-2UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY="},{"Name":"label","Value":"_content/HotelReservationsManager/HotelReservationsManager.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1142"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY=\u0022"},{"Name":"Last-Modified","Value":"Fri, 20 Mar 2026 12:38:52 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1142"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00222UcCIdovrvYy3KinKiHordu2mqF41ae72J6lPSPY/QY=\u0022"},{"Name":"Last-Modified","Value":"Sat, 04 Apr 2026 10:36:42 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/HotelReservationsManager/js/site.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>

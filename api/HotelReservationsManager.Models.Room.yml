@@ -1,0 +1,985 @@
+### YamlMime:ManagedReference
+items:
+- uid: HotelReservationsManager.Models.Room
+  commentId: T:HotelReservationsManager.Models.Room
+  id: Room
+  parent: HotelReservationsManager.Models
+  children:
+  - HotelReservationsManager.Models.Room.Capacity
+  - HotelReservationsManager.Models.Room.Id
+  - HotelReservationsManager.Models.Room.IsFree
+  - HotelReservationsManager.Models.Room.Number
+  - HotelReservationsManager.Models.Room.PriceAdult
+  - HotelReservationsManager.Models.Room.PriceKid
+  - HotelReservationsManager.Models.Room.Reservations
+  - HotelReservationsManager.Models.Room.Type
+  langs:
+  - csharp
+  - vb
+  name: Room
+  nameWithType: Room
+  fullName: HotelReservationsManager.Models.Room
+  type: Class
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Room
+    path: Models/Room.cs
+    startLine: 12
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  summary: >-
+    Represents a hotel room, Stores details such as capacity, type, room number, and a separate pre-night prices for adults and children.
+
+    Tracks aviability through flag indicating wether the room is currently free, and maintains a collection of associated <xref href="HotelReservationsManager.Models.Reservation" data-throw-if-not-resolved="false"></xref> records.
+  example: []
+  syntax:
+    content: >-
+      [Index("Number", new string[] { }, Name = "UQ__Rooms__FD291E416BD6D9CF", IsUnique = true)]
+
+      public class Room
+    content.vb: >-
+      <Index("Number", New String() { }, Name:="UQ__Rooms__FD291E416BD6D9CF", IsUnique:=True)>
+
+      Public Class Room
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: HotelReservationsManager.Models.Room.Id
+  commentId: P:HotelReservationsManager.Models.Room.Id
+  id: Id
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: Room.Id
+  fullName: HotelReservationsManager.Models.Room.Id
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Id
+    path: Models/Room.cs
+    startLine: 15
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Key]
+
+      [Column("id")]
+
+      public int Id { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Key>
+
+      <Column("id")>
+
+      Public Property Id As Integer
+  overload: HotelReservationsManager.Models.Room.Id*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.KeyAttribute
+    ctor: System.ComponentModel.DataAnnotations.KeyAttribute.#ctor
+    arguments: []
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: id
+- uid: HotelReservationsManager.Models.Room.Capacity
+  commentId: P:HotelReservationsManager.Models.Room.Capacity
+  id: Capacity
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: Capacity
+  nameWithType: Room.Capacity
+  fullName: HotelReservationsManager.Models.Room.Capacity
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Capacity
+    path: Models/Room.cs
+    startLine: 19
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Capacity is required.")]
+
+      [Column("capacity")]
+
+      [Range(1, 2147483647, ErrorMessage = "Capacity must be at least 1.")]
+
+      public int Capacity { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Required(ErrorMessage:="Capacity is required.")>
+
+      <Column("capacity")>
+
+      <Range(1, 2147483647, ErrorMessage:="Capacity must be at least 1.")>
+
+      Public Property Capacity As Integer
+  overload: HotelReservationsManager.Models.Room.Capacity*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Capacity is required.
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: capacity
+  - type: System.ComponentModel.DataAnnotations.RangeAttribute
+    ctor: System.ComponentModel.DataAnnotations.RangeAttribute.#ctor(System.Int32,System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 1
+    - type: System.Int32
+      value: 2147483647
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Capacity must be at least 1.
+- uid: HotelReservationsManager.Models.Room.Type
+  commentId: P:HotelReservationsManager.Models.Room.Type
+  id: Type
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: Room.Type
+  fullName: HotelReservationsManager.Models.Room.Type
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Type
+    path: Models/Room.cs
+    startLine: 24
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Room type is required.")]
+
+      [Column("type")]
+
+      [StringLength(50, ErrorMessage = "Room type cannot exceed 50 characters.")]
+
+      public string Type { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <Required(ErrorMessage:="Room type is required.")>
+
+      <Column("type")>
+
+      <StringLength(50, ErrorMessage:="Room type cannot exceed 50 characters.")>
+
+      Public Property Type As String
+  overload: HotelReservationsManager.Models.Room.Type*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Room type is required.
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: type
+  - type: System.ComponentModel.DataAnnotations.StringLengthAttribute
+    ctor: System.ComponentModel.DataAnnotations.StringLengthAttribute.#ctor(System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 50
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Room type cannot exceed 50 characters.
+- uid: HotelReservationsManager.Models.Room.IsFree
+  commentId: P:HotelReservationsManager.Models.Room.IsFree
+  id: IsFree
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: IsFree
+  nameWithType: Room.IsFree
+  fullName: HotelReservationsManager.Models.Room.IsFree
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: IsFree
+    path: Models/Room.cs
+    startLine: 29
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Column("is_free")]
+
+      public bool IsFree { get; set; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: >-
+      <Column("is_free")>
+
+      Public Property IsFree As Boolean
+  overload: HotelReservationsManager.Models.Room.IsFree*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: is_free
+- uid: HotelReservationsManager.Models.Room.PriceAdult
+  commentId: P:HotelReservationsManager.Models.Room.PriceAdult
+  id: PriceAdult
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: PriceAdult
+  nameWithType: Room.PriceAdult
+  fullName: HotelReservationsManager.Models.Room.PriceAdult
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: PriceAdult
+    path: Models/Room.cs
+    startLine: 32
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Adult price is required.")]
+
+      [Column("price_adult", TypeName = "decimal(10, 2)")]
+
+      [Range(0.01, 99999999.99, ErrorMessage = "Adult price must be greater than 0.")]
+
+      public decimal PriceAdult { get; set; }
+    parameters: []
+    return:
+      type: System.Decimal
+    content.vb: >-
+      <Required(ErrorMessage:="Adult price is required.")>
+
+      <Column("price_adult", TypeName:="decimal(10, 2)")>
+
+      <Range(0.01, 99999999.99, ErrorMessage:="Adult price must be greater than 0.")>
+
+      Public Property PriceAdult As Decimal
+  overload: HotelReservationsManager.Models.Room.PriceAdult*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Adult price is required.
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: price_adult
+    namedArguments:
+    - name: TypeName
+      type: System.String
+      value: decimal(10, 2)
+  - type: System.ComponentModel.DataAnnotations.RangeAttribute
+    ctor: System.ComponentModel.DataAnnotations.RangeAttribute.#ctor(System.Double,System.Double)
+    arguments:
+    - type: System.Double
+      value: 0.01
+    - type: System.Double
+      value: 99999999.99
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Adult price must be greater than 0.
+- uid: HotelReservationsManager.Models.Room.PriceKid
+  commentId: P:HotelReservationsManager.Models.Room.PriceKid
+  id: PriceKid
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: PriceKid
+  nameWithType: Room.PriceKid
+  fullName: HotelReservationsManager.Models.Room.PriceKid
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: PriceKid
+    path: Models/Room.cs
+    startLine: 37
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Kid price is required.")]
+
+      [Column("price_kid", TypeName = "decimal(10, 2)")]
+
+      [Range(0.01, 99999999.99, ErrorMessage = "Kid price must be greater than 0.")]
+
+      public decimal PriceKid { get; set; }
+    parameters: []
+    return:
+      type: System.Decimal
+    content.vb: >-
+      <Required(ErrorMessage:="Kid price is required.")>
+
+      <Column("price_kid", TypeName:="decimal(10, 2)")>
+
+      <Range(0.01, 99999999.99, ErrorMessage:="Kid price must be greater than 0.")>
+
+      Public Property PriceKid As Decimal
+  overload: HotelReservationsManager.Models.Room.PriceKid*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Kid price is required.
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: price_kid
+    namedArguments:
+    - name: TypeName
+      type: System.String
+      value: decimal(10, 2)
+  - type: System.ComponentModel.DataAnnotations.RangeAttribute
+    ctor: System.ComponentModel.DataAnnotations.RangeAttribute.#ctor(System.Double,System.Double)
+    arguments:
+    - type: System.Double
+      value: 0.01
+    - type: System.Double
+      value: 99999999.99
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Kid price must be greater than 0.
+- uid: HotelReservationsManager.Models.Room.Number
+  commentId: P:HotelReservationsManager.Models.Room.Number
+  id: Number
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: Number
+  nameWithType: Room.Number
+  fullName: HotelReservationsManager.Models.Room.Number
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Number
+    path: Models/Room.cs
+    startLine: 42
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [Required(ErrorMessage = "Room number is required.")]
+
+      [Column("number")]
+
+      [Range(1, 2147483647, ErrorMessage = "Room number must be greater than 0.")]
+
+      public int Number { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: >-
+      <Required(ErrorMessage:="Room number is required.")>
+
+      <Column("number")>
+
+      <Range(1, 2147483647, ErrorMessage:="Room number must be greater than 0.")>
+
+      Public Property Number As Integer
+  overload: HotelReservationsManager.Models.Room.Number*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.RequiredAttribute
+    ctor: System.ComponentModel.DataAnnotations.RequiredAttribute.#ctor
+    arguments: []
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Room number is required.
+  - type: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.ColumnAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: number
+  - type: System.ComponentModel.DataAnnotations.RangeAttribute
+    ctor: System.ComponentModel.DataAnnotations.RangeAttribute.#ctor(System.Int32,System.Int32)
+    arguments:
+    - type: System.Int32
+      value: 1
+    - type: System.Int32
+      value: 2147483647
+    namedArguments:
+    - name: ErrorMessage
+      type: System.String
+      value: Room number must be greater than 0.
+- uid: HotelReservationsManager.Models.Room.Reservations
+  commentId: P:HotelReservationsManager.Models.Room.Reservations
+  id: Reservations
+  parent: HotelReservationsManager.Models.Room
+  langs:
+  - csharp
+  - vb
+  name: Reservations
+  nameWithType: Room.Reservations
+  fullName: HotelReservationsManager.Models.Room.Reservations
+  type: Property
+  source:
+    remote:
+      path: Models/Room.cs
+      branch: main
+      repo: https://github.com/Ralitsa07/HotelReservationsManagerPRJ.git
+    id: Reservations
+    path: Models/Room.cs
+    startLine: 47
+  assemblies:
+  - HotelReservationsManager
+  namespace: HotelReservationsManager.Models
+  syntax:
+    content: >-
+      [InverseProperty("Room")]
+
+      public virtual ICollection<Reservation> Reservations { get; set; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.ICollection{HotelReservationsManager.Models.Reservation}
+    content.vb: >-
+      <InverseProperty("Room")>
+
+      Public Overridable Property Reservations As ICollection(Of Reservation)
+  overload: HotelReservationsManager.Models.Room.Reservations*
+  attributes:
+  - type: System.ComponentModel.DataAnnotations.Schema.InversePropertyAttribute
+    ctor: System.ComponentModel.DataAnnotations.Schema.InversePropertyAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: Room
+references:
+- uid: HotelReservationsManager.Models.Reservation
+  commentId: T:HotelReservationsManager.Models.Reservation
+  parent: HotelReservationsManager.Models
+  href: HotelReservationsManager.Models.Reservation.html
+  name: Reservation
+  nameWithType: Reservation
+  fullName: HotelReservationsManager.Models.Reservation
+- uid: HotelReservationsManager.Models
+  commentId: N:HotelReservationsManager.Models
+  href: HotelReservationsManager.html
+  name: HotelReservationsManager.Models
+  nameWithType: HotelReservationsManager.Models
+  fullName: HotelReservationsManager.Models
+  spec.csharp:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html
+  spec.vb:
+  - uid: HotelReservationsManager
+    name: HotelReservationsManager
+    href: HotelReservationsManager.html
+  - name: .
+  - uid: HotelReservationsManager.Models
+    name: Models
+    href: HotelReservationsManager.Models.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: HotelReservationsManager.Models.Room.Id*
+  commentId: Overload:HotelReservationsManager.Models.Room.Id
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_Id
+  name: Id
+  nameWithType: Room.Id
+  fullName: HotelReservationsManager.Models.Room.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: HotelReservationsManager.Models.Room.Capacity*
+  commentId: Overload:HotelReservationsManager.Models.Room.Capacity
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_Capacity
+  name: Capacity
+  nameWithType: Room.Capacity
+  fullName: HotelReservationsManager.Models.Room.Capacity
+- uid: HotelReservationsManager.Models.Room.Type*
+  commentId: Overload:HotelReservationsManager.Models.Room.Type
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_Type
+  name: Type
+  nameWithType: Room.Type
+  fullName: HotelReservationsManager.Models.Room.Type
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: HotelReservationsManager.Models.Room.IsFree*
+  commentId: Overload:HotelReservationsManager.Models.Room.IsFree
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_IsFree
+  name: IsFree
+  nameWithType: Room.IsFree
+  fullName: HotelReservationsManager.Models.Room.IsFree
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: HotelReservationsManager.Models.Room.PriceAdult*
+  commentId: Overload:HotelReservationsManager.Models.Room.PriceAdult
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_PriceAdult
+  name: PriceAdult
+  nameWithType: Room.PriceAdult
+  fullName: HotelReservationsManager.Models.Room.PriceAdult
+- uid: System.Decimal
+  commentId: T:System.Decimal
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal
+  nameWithType: decimal
+  fullName: decimal
+  nameWithType.vb: Decimal
+  fullName.vb: Decimal
+  name.vb: Decimal
+- uid: HotelReservationsManager.Models.Room.PriceKid*
+  commentId: Overload:HotelReservationsManager.Models.Room.PriceKid
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_PriceKid
+  name: PriceKid
+  nameWithType: Room.PriceKid
+  fullName: HotelReservationsManager.Models.Room.PriceKid
+- uid: HotelReservationsManager.Models.Room.Number*
+  commentId: Overload:HotelReservationsManager.Models.Room.Number
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_Number
+  name: Number
+  nameWithType: Room.Number
+  fullName: HotelReservationsManager.Models.Room.Number
+- uid: HotelReservationsManager.Models.Room.Reservations*
+  commentId: Overload:HotelReservationsManager.Models.Room.Reservations
+  href: HotelReservationsManager.Models.Room.html#HotelReservationsManager_Models_Room_Reservations
+  name: Reservations
+  nameWithType: Room.Reservations
+  fullName: HotelReservationsManager.Models.Room.Reservations
+- uid: System.Collections.Generic.ICollection{HotelReservationsManager.Models.Reservation}
+  commentId: T:System.Collections.Generic.ICollection{HotelReservationsManager.Models.Reservation}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.ICollection`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  name: ICollection<Reservation>
+  nameWithType: ICollection<Reservation>
+  fullName: System.Collections.Generic.ICollection<HotelReservationsManager.Models.Reservation>
+  nameWithType.vb: ICollection(Of Reservation)
+  fullName.vb: System.Collections.Generic.ICollection(Of HotelReservationsManager.Models.Reservation)
+  name.vb: ICollection(Of Reservation)
+  spec.csharp:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: <
+  - uid: HotelReservationsManager.Models.Reservation
+    name: Reservation
+    href: HotelReservationsManager.Models.Reservation.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: HotelReservationsManager.Models.Reservation
+    name: Reservation
+    href: HotelReservationsManager.Models.Reservation.html
+  - name: )
+- uid: System.Collections.Generic.ICollection`1
+  commentId: T:System.Collections.Generic.ICollection`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  name: ICollection<T>
+  nameWithType: ICollection<T>
+  fullName: System.Collections.Generic.ICollection<T>
+  nameWithType.vb: ICollection(Of T)
+  fullName.vb: System.Collections.Generic.ICollection(Of T)
+  name.vb: ICollection(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.ICollection`1
+    name: ICollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.icollection-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
