@@ -1,0 +1,910 @@
+{
+  "source_base_path": "E:/ItKariera/Hotel/HotelReservationsManager",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.DateOnlyModelBinder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.DateOnlyModelBinder.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.DateOnlyModelBinder",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.DateOnlyModelBinder.yml\" sourcestartlinenumber=\"1\">Custom model binder for DateOnly type.\nRequired because ASP.NET Core does not bind DateOnly from HTML date inputs by default.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.DateOnlyModelBinderProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.DateOnlyModelBinderProvider.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.DateOnlyModelBinderProvider",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.DateOnlyModelBinderProvider.yml\" sourcestartlinenumber=\"1\">Provider that registers DateOnlyModelBinder for all DateOnly and DateOnly? properties.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Migrations.Auth.AddIdentity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Migrations.Auth.AddIdentity.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Migrations.Auth.AddIdentity",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Migrations.Auth.AddIdentity.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Migrations.Auth.AddIdentityTables.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Migrations.Auth.AddIdentityTables.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Migrations.Auth.AddIdentityTables",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Migrations.Auth.AddIdentityTables.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Migrations.Auth.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Migrations.Auth.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Migrations.Auth",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.ApplicationUser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.ApplicationUser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.ApplicationUser",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.AuthDbContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.AuthDbContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.AuthDbContext",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.Client.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.Client.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.Client",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.Client.yml\" sourcestartlinenumber=\"1\">Represents a hotel client. Stores personal details such as first and last name, mobile number, and email address,\nalong with a flag indicating wether the client is an adult. Maintance a collection of reservations thorugh <xref href=\"HotelReservationsManager.Models.ReservationClient\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.HotelReservationsManagerContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.HotelReservationsManagerContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.HotelReservationsManagerContext",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.HotelReservationsManagerContext.yml\" sourcestartlinenumber=\"1\">Represents the primary Entity Framework database context for the Hotel Reservations Manager application.\nExposes <xref href=\"Microsoft.EntityFrameworkCore.DbSet%601\" data-throw-if-not-resolved=\"false\"></xref> collections for <xref href=\"HotelReservationsManager.Models.Client\" data-throw-if-not-resolved=\"false\"></xref>, <xref href=\"HotelReservationsManager.Models.Reservation\" data-throw-if-not-resolved=\"false\"></xref>, <xref href=\"HotelReservationsManager.Models.ReservationClient\" data-throw-if-not-resolved=\"false\"></xref>,\n<xref href=\"HotelReservationsManager.Models.Room\" data-throw-if-not-resolved=\"false\"></xref>, and <xref href=\"HotelReservationsManager.Models.User\" data-throw-if-not-resolved=\"false\"></xref>. Configures entity relationships, primary keys, and delete behaviors through the Fluent API\nin <xref href=\"HotelReservationsManager.Models.HotelReservationsManagerContext.OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.Reservation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.Reservation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.Reservation",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.Reservation.yml\" sourcestartlinenumber=\"1\">Represents a hotel reservation. Stores check-in and check-out dates, wether breakfast or all-inclusive is included, and the total amount due.\nLinked to a specific <xref href=\"HotelReservationsManager.Models.Reservation.Room\" data-throw-if-not-resolved=\"false\"></xref> and the <xref href=\"HotelReservationsManager.Models.Reservation.User\" data-throw-if-not-resolved=\"false\"></xref> who created the reservation, and maintance a collection of associated clients\nthrough <xref href=\"HotelReservationsManager.Models.ReservationClient\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.ReservationClient.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.ReservationClient.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.ReservationClient",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.ReservationClient.yml\" sourcestartlinenumber=\"1\">Represents the many-to-many relationship between <xref href=\"HotelReservationsManager.Models.ReservationClient.Reservation\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"HotelReservationsManager.Models.ReservationClient.Client\" data-throw-if-not-resolved=\"false\"></xref>. Each record uniquely links a client to\na reservation, enforced by a composite unique index on <xref href=\"HotelReservationsManager.Models.ReservationClient.ReservationId\" data-throw-if-not-resolved=\"false\"></xref> and <xref href=\"HotelReservationsManager.Models.ReservationClient.ClientId\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.Room.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.Room.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.Room",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.Room.yml\" sourcestartlinenumber=\"1\">Represents a hotel room, Stores details such as capacity, type, room number, and a separate pre-night prices for adults and children.\nTracks aviability through flag indicating wether the room is currently free, and maintains a collection of associated <xref href=\"HotelReservationsManager.Models.Reservation\" data-throw-if-not-resolved=\"false\"></xref> records.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.User.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.User.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models.User",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Models.User.yml\" sourcestartlinenumber=\"1\">Represents a system user (employee). Stores personal and employment details\nsuch as full name, EGN, mobile number, email, hire date, and an optional\nrelease date for employees who are no longer active. Enforces uniqueness on\nboth username and EGN. Distinguishes between regular employees and administrators\nvia the <xref href=\"HotelReservationsManager.Models.User.IsAdmin\" data-throw-if-not-resolved=\"false\"></xref> flag, and tracks account status through\n<xref href=\"HotelReservationsManager.Models.User.IsActive\" data-throw-if-not-resolved=\"false\"></xref>. Maintains a collection of <xref href=\"HotelReservationsManager.Models.Reservation\" data-throw-if-not-resolved=\"false\"></xref>\nrecords created by the user.    `</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.Account.LoginModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.Account.LoginModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.Account.LoginModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.Account.LogoutModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.Account.LogoutModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.Account.LogoutModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.Account.RegisterModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.Account.RegisterModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.Account.RegisterModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.Account.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.Account.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.Account",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.ErrorModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.ErrorModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.ErrorModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.PrivacyModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.PrivacyModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages.PrivacyModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients.DetailsModel",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Pages_Clients.DetailsModel.yml\" sourcestartlinenumber=\"1\">Shows client details and a paginated list of all reservations made by this client.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients.IndexModel",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Pages_Clients.IndexModel.yml\" sourcestartlinenumber=\"1\">Displays a paginated and filterable list of all hotel clients.\nAccessible by all authenticated users.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Clients.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Clients.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Clients",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_ReservationClients.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_ReservationClients.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_ReservationClients",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations.CreateModel",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Pages_Reservations.CreateModel.yml\" sourcestartlinenumber=\"1\">Handles creation of a new reservation.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations.IndexModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Reservations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Reservations.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Reservations",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms.IndexModel",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Pages_Rooms.IndexModel.yml\" sourcestartlinenumber=\"1\">Displays a paginated and filterable list of hotel rooms.\nSupports filtering by capacity, room type, and availability.\nAll authenticated users can view rooms; only admins can create/edit/delete.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Rooms.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Rooms.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Rooms",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.CreateModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.CreateModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users.CreateModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.DeleteModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.DeleteModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users.DeleteModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.DetailsModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.DetailsModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users.DetailsModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.EditModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.EditModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users.EditModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.IndexModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.IndexModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users.IndexModel",
+      "Summary": "<p sourcefile=\"api/HotelReservationsManager.Pages_Users.IndexModel.yml\" sourcestartlinenumber=\"1\">Displays a paginated and filterable list of all hotel employees.\nOnly accessible by administrators.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Pages_Users.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Pages_Users.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Pages_Users",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.Program.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.Program.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.Program",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.ViewModels.LoginViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.ViewModels.LoginViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.ViewModels.LoginViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.ViewModels.RegisterViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.ViewModels.RegisterViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.ViewModels.RegisterViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.ViewModels.ReservationCreateViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.ViewModels.ReservationCreateViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.ViewModels.ReservationCreateViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.ViewModels.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.ViewModels.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager.ViewModels",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/HotelReservationsManager.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/HotelReservationsManager.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HotelReservationsManager",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "wwwroot/lib/jquery-validation/LICENSE.md",
+      "output": {
+        ".html": {
+          "relative_path": "wwwroot/lib/jquery-validation/LICENSE.html"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
